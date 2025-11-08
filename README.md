@@ -1,0 +1,2 @@
+# ChillCoin
+CHILLCOIN
